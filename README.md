@@ -4,7 +4,9 @@
 
 **Leveraging Large Language Models for Domain-Agnostic Aspect-Aware Recommendation**
 
-Official implementation of **Domain-Agnostic Aspect-Aware Recommendation (DAAR)**.
+Official implementation of **Domain-Agnostic Aspect-Aware Recommendation (DAAR)**, published in *Expert Systems* (2026).
+
+[Published paper (DOI)](https://doi.org/10.1111/exsy.70464)
 
 </div>
 
@@ -59,4 +61,18 @@ DAAR performance (mean ± standard deviation over five runs; lower is better):
 
 ## Citation
 
-Citation information will be added after publication.
+Kim, D., Woo, S., Park, S., Li, X., & Kim, J. (2026). Leveraging large language models for domain-agnostic aspect-aware recommendation. *Expert Systems, 43*(12), e70464. https://doi.org/10.1111/exsy.70464
+
+```bibtex
+@article{kim2026daar,
+  author  = {Kim, Donghyeon and Woo, Soohyun and Park, Seonu and Li, Xinzhe and Kim, Jaekyeong},
+  title   = {Leveraging Large Language Models for Domain-Agnostic Aspect-Aware Recommendation},
+  journal = {Expert Systems},
+  year    = {2026},
+  volume  = {43},
+  number  = {12},
+  pages   = {e70464},
+  doi     = {10.1111/exsy.70464},
+  url     = {https://doi.org/10.1111/exsy.70464}
+}
+```
